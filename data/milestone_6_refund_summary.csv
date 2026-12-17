@@ -1,0 +1,12 @@
+Metric,Value
+Total original orders,1600.0
+Orders with refund requests,912.0
+Orders without refund requests,688.0
+Total refund requests,1350.0
+Pending refund requests,454.0
+Failed refund requests,188.0
+Orders with pending/failed refunds,540.0
+Total requested refund amount,15083022.0
+High-value refund threshold,31788.699999999997
+High-value refund cases,92.0
+Refunds exceeding order amount,223.0

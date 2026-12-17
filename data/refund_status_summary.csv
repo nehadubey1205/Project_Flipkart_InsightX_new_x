@@ -1,0 +1,4 @@
+refund_status,refund_count,percentage
+completed,708,52.44
+pending,454,33.63
+failed,188,13.93

@@ -1,0 +1,13 @@
+Metric,Value
+Total complaint records,1500
+Total distinct complaint IDs,1500
+Orders with complaint records,967
+Orders with multiple complaints,395
+Customers with multiple complaints,371
+Total open complaints,503
+Total in-progress complaints,378
+Total unresolved complaints,881
+Total resolved complaints,619
+Complaints with missing order IDs,0
+Complaints with missing customer IDs,0
+Complaints with missing dates,0

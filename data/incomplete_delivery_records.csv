@@ -1,0 +1,14 @@
+order_id,customer_id,customer_city,order_status,delivery_delay_days,refund_count,total_refund_amount,pending_or_failed_refund_count,complaint_count,open_complaint_count,promised_delivery_date,actual_delivery_date,delivery_info_incomplete
+FKO001245,CUS00754,Ahmedabad,delivered,,1,10108.0,0,1,0,2026-06-14,,True
+FKO000664,CUS00657,Delhi,delivered,,1,1408.0,0,1,1,2026-01-20,,True
+FKO000913,CUS00687,Bengaluru,delivered,,0,0.0,0,2,0,2026-02-05,,True
+FKO000830,CUS00041,Bengaluru,delivered,,0,0.0,0,0,0,2026-05-01,,True
+FKO000166,CUS00347,Mumbai,delivered,,1,4795.0,0,0,0,2026-06-17,,True
+FKO000581,CUS00164,Pune,delivered,,0,0.0,0,0,0,2026-01-31,,True
+FKO001162,CUS00720,Delhi,delivered,,2,26307.0,0,0,0,2026-01-28,,True
+FKO000249,CUS00368,Ahmedabad,delivered,,2,39957.0,2,3,1,2026-01-27,,True
+FKO001411,CUS00070,Pune,delivered,,1,17211.0,0,1,0,2026-02-27,,True
+FKO000332,CUS00240,Indore,delivered,,1,12966.0,1,2,1,2026-02-17,,True
+FKO000747,CUS00460,Bengaluru,delivered,,1,8554.0,0,3,2,2026-06-30,,True
+FKO001577,CUS00558,Pune,delivered,,0,0.0,0,0,0,2026-08-11,,True
+FKO001494,CUS00089,Chennai,delivered,,0,0.0,0,1,0,2026-03-14,,True

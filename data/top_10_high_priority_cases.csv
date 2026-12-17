@@ -1,0 +1,11 @@
+order_id,customer_id,customer_city,order_status,delivery_delay_days,refund_count,total_refund_amount,pending_or_failed_refund_count,complaint_count,open_complaint_count,promised_delivery_date,actual_delivery_date,delivery_info_incomplete,delayed_over_3_days,refund_needs_attention,repeated_complaints,issue_signal_count,support_priority
+FKO000212,CUS00015,Ahmedabad,delivered,10.0,2,4343.0,1,2,0,2026-05-10,2026-05-20,False,True,True,True,3,High
+FKO001090,CUS00368,Hyderabad,delivered,10.0,2,12548.0,1,2,1,2026-02-26,2026-03-08,False,True,True,True,3,High
+FKO001404,CUS00264,Chennai,delivered,10.0,2,13387.0,1,2,0,2026-02-24,2026-03-06,False,True,True,True,3,High
+FKO000591,CUS00341,Pune,delivered,10.0,2,12866.0,2,2,1,2026-08-04,2026-08-14,False,True,True,True,3,High
+FKO001193,CUS00040,Mumbai,delivered,7.0,4,36360.0,2,2,0,2026-04-08,2026-04-15,False,True,True,True,3,High
+FKO000036,CUS00062,Pune,delivered,7.0,1,8391.0,1,2,0,2026-04-05,2026-04-12,False,True,True,True,3,High
+FKO000879,CUS00213,Bengaluru,delivered,7.0,1,4250.0,1,2,0,2026-07-13,2026-07-20,False,True,True,True,3,High
+FKO000213,CUS00649,Mumbai,delivered,7.0,1,9591.0,1,2,1,2026-04-26,2026-05-03,False,True,True,True,3,High
+FKO001010,CUS00627,Kolkata,delivered,7.0,1,7350.0,1,2,0,2026-04-22,2026-04-29,False,True,True,True,3,High
+FKO000859,CUS00089,Mumbai,delivered,7.0,2,10657.0,1,2,1,2026-02-17,2026-02-24,False,True,True,True,3,High

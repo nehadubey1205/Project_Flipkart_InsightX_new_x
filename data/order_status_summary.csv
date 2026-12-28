@@ -1,0 +1,5 @@
+order_status,order_count,percentage
+delivered,1126,70.38
+shipped,213,13.31
+pending,162,10.12
+cancelled,99,6.19

@@ -1,0 +1,5 @@
+Stage,Row_Count,Difference_From_Original
+Original cleaned orders,1600,0
+After refund integration,1600,0
+After complaint integration,1600,0
+Final consolidated orders,1600,0

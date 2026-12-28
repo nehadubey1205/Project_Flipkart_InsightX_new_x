@@ -1,0 +1,9 @@
+Metric,Refunds Before,Refunds After,Complaints Before,Complaints After
+Total records,1371,1350,1525,1500
+Duplicate IDs,21,0,25,0
+Duplicate rows involved,42,0,50,0
+Conflicting duplicate IDs,0,0,0,0
+Missing record IDs,0,0,0,0
+Missing order IDs,0,0,0,0
+Unmatched order IDs,Not checked,18,Not checked,20
+Missing or invalid dates,0,0,0,0
